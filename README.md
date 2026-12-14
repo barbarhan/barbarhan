@@ -32,5 +32,5 @@ I helped [recover final answers in long Codex conversations](https://github.com/
 
 **Infrastructure** · Linux, Docker, Proxmox, Azure fundamentals  
 **Delivery & operations** · CI/CD, automation, monitoring, troubleshooting  
-**App development** · TypeScript, React Native, Expo
+**App delivery** · TestFlight, App Store Connect, iOS releases
 
